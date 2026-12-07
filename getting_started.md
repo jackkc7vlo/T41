@@ -8,7 +8,7 @@ At first glance, building the T41-EP may seem a bit intimidating. To be frank, t
 
 - Online Discussion Group [Groups.io Software Controlled Ham Radio](https://groups.io/g/SoftwareControlledHamRadio).  Here you can post and find just about anything about the project.   The authors of the book as well as all the designers of the boards, software and even 3D printed project files all hang out here and are more than happy to answer any questions.   This group is a must!
 
--  [Boards and Kits.com](https://boardsandkits.com/) This online store is run by Dr. William J. Schmidt who is extremely active on the above group.   On this site you can buy each of the PCB boards used in the T41.  Bill sells the boards at cost with no markup.  Most boards are just a few dollars.  But if you are just getting going, bill sells a [complete set of boards](https://boardsandkits.com/product/t41-v12-8-full-board-set-bare/) for less than $20!
+-  [Boards and Kits.com](https://boardsandkits.com/) This online store is run by Dr. William J. Schmidt who is extremely active on the above group.   On this site you can buy each of the PCB boards used in the T41.  Bill sells the boards at cost with no markup.  Most boards are just a few dollars.  But if you are just getting going, Bill sells a [complete set of boards](https://boardsandkits.com/product/t41-v12-8-full-board-set-bare/) for less than $20!
 
 - Repositories.  The T41-EP is completely open source!  At present, there are 3 main repositories used in the project.  There are numerous other repositories where people have made their own modifications to the platform.   
 	
@@ -26,4 +26,31 @@ Here are a list of tools you must or should have to make the build successful an
 - Solder Paste - for using hot air on SMD parts [Wonderway Sn42/Bi58 T4 Lead Free Solder Paste No Clean, 138℃ Melting Point (30g)](https://www.amazon.com/dp/B0BLSJQPR6)
 - Solder Wick - To remove excess solder or for removing thru-hole parts [Desoldering Wick Braid Remover](https://www.amazon.com/dp/B094GZ6CPZ)
 - Good pair of tweezers - I like the curved tip [Precision Titanium Alloy Tweezers for Electronics Repair](https://www.amazon.com/dp/B0D6RRJNRQ)
-- 
+-  Power Supply - You can use an ordinary power 12V supply, but I like to have something where I can control the max current in case I have a short.  [DE Regulated Power Supply](https://www.amazon.com/Adjustable-Switching-Regulated-Adjustments-Jesverty/dp/B09YSJQWRG)
+- [Circuit Board Holder](https://www.amazon.com/dp/B0F9SJGNWR) 
+- [Magnifying Lamp](https://www.amazon.com/dp/B0C5MC6QNW)
+- Decent Oscilloscope ( * ) - I have this [one](https://www.amazon.com/Siglent-Technologies-SDS1202X-Oscilloscope-Channels/dp/B06XZML6RD)  but cheaper would work too. 100Mhz or better (Ask what other people are using on the Group.io site)
+- [Nano VNA ](https://www.amazon.com/AURSINC-NanoVNA-H-Vector-Network-Analyzer/dp/B07Z5VY7B6)( * ) - or better
+- [TinySA ](https://www.amazon.com/Portable-TinySA-Spectrum-Frequency-Generator/dp/B08FB5XT7B)
+- [IDC Crimp Tool](https://www.amazon.com/dp/B07V42WYNB) - If you want to make your own cables (highly recommended)
+- [IDC Ribbon Cable](https://www.amazon.com/dp/B01NC2L2WB) - If you want to make your own cables 
+- [LCR Meter ](https://www.amazon.com/FNIRSI-LC1020E-Capacitor-Component-Calibration/dp/B0FL7QG7MX) - Something that you can use to test the coils you need to make
+
+## Note: Buying Parts 
+
+Each of the boards will have its own bill of materials including links to get parts.  When buying the SMD components, it is recommended that you buy a few extras of each of they are not expensive.  There have been many a time when I have tried to pick up a part with the tweezers and inadvertently "Tiddly Winked" the part and so it got sacrificed to the carpet gods never to be seen again.
+
+## Recommended Build Order
+
+There is a preferred building order that allows assembly testing as you go.  Once the Main board is built, you can load specific software to test the Main board and any other subsequent board you build.  The testing software can be found [here](https://github.com/KI3P/Phoenix/tree/main/code/src/BoardTest).
+
+Each of the links below will have links to BOMs, board ordering, and assembly instructions.
+
+[Main Board](./T41_V012_Files/main_board_readme.md)
+[Display](./T41_V012_Files/display_readme.md)
+[Front Panel](./T41_V012_Files/front_panel_readme.md)
+[RF Board](./T41_V012_Files/RF_board_readme.md)
+[Band Pass Filter (BPF)](./T41_V012_Files/band_pass_readme.md)
+[Low Pass Filters (LPF)](./T41_V012_Files/low_pass_readme.md)
+[20W PA](./T41_V012_Files/20W_readme.md)
+[Automatic Tuners (ATU)](./T41_V012_Files/automatic_tuner_readme.md)
