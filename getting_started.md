@@ -47,10 +47,17 @@ There is a preferred building order that allows assembly testing as you go.  Onc
 Each of the links below will have links to BOMs, board ordering, and assembly instructions.
 
 [Main Board](./T41_V012_Files/main_board_readme.md)
+
 [Display](./T41_V012_Files/display_readme.md)
+
 [Front Panel](./T41_V012_Files/front_panel_readme.md)
+
 [RF Board](./T41_V012_Files/RF_board_readme.md)
+
 [Band Pass Filter (BPF)](./T41_V012_Files/band_pass_readme.md)
+
 [Low Pass Filters (LPF)](./T41_V012_Files/low_pass_readme.md)
+
 [20W PA](./T41_V012_Files/20W_readme.md)
+
 [Automatic Tuners (ATU)](./T41_V012_Files/automatic_tuner_readme.md)
