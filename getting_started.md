@@ -8,7 +8,7 @@ At first glance, building the T41-EP may seem a bit intimidating. To be frank, t
 
 - Online Discussion Group [Groups.io Software Controlled Ham Radio](https://groups.io/g/SoftwareControlledHamRadio).  Here you can post and find just about anything about the project.   The authors of the book as well as all the designers of the boards, software and even 3D printed project files all hang out here and are more than happy to answer any questions.   This group is a must!
 
--  [Boards and Kits.com](https://boardsandkits.com/) This online store is run by Dr. William J. Schmidt who is extremely active on the above group.   On this site you can by each of the PCB boards used in the T41.  Bill sells the boards at cost with no markup.  Most boards are just a few dollars.  But if you are just getting going, bill sells a complete set of boards [complete set of boards](https://boardsandkits.com/product/t41-v12-8-full-board-set-bare/) for less than $20!
+-  [Boards and Kits.com](https://boardsandkits.com/) This online store is run by Dr. William J. Schmidt who is extremely active on the above group.   On this site you can buy each of the PCB boards used in the T41.  Bill sells the boards at cost with no markup.  Most boards are just a few dollars.  But if you are just getting going, bill sells a [complete set of boards](https://boardsandkits.com/product/t41-v12-8-full-board-set-bare/) for less than $20!
 
 - Repositories.  The T41-EP is completely open source!  At present, there are 3 main repositories used in the project.  There are numerous other repositories where people have made their own modifications to the platform.   
 	
